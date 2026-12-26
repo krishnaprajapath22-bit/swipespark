@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwipeSpark - Gen Z Dating App</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0f172a, #111827, #18181b);
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+        .container { width: 90%; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .gradient-text { background: linear-gradient(90deg, #ec4899, #f97316, #8b5cf6); -webkit-background-clip: text; color: transparent; font-size: 3rem; font-weight: 800; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
+        .logo { font-size: 1.8rem; font-weight: 800; background: linear-gradient(90deg, #ec4899, #f97316); -webkit-background-clip: text; color: transparent; }
+        a { color: #ec4899; text-decoration: none; }
+        .btn { padding: 12px 24px; border-radius: 9999px; border: none; cursor: pointer; font-weight: 600; }
+        .btn-primary { background: linear-gradient(90deg, #ec4899, #f97316); color: white; }
+        .btn-outline { border: 2px solid #ec4899; background: transparent; color: #ec4899; }
+        section { padding: 100px 0; }
+        .card { background: rgba(255, 255, 255, 0.05); border-radius: 15px; padding: 20px; }
+        .profile-pic { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; border: 3px solid #ec4899; }
+    </style>
+</head>
+<body>
+    <section class="hero-section">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">SwipeSpark</div>
+                <div><a href="#features">Features</a> <a href="#games">Games</a> <a href="#contact">Contact</a></div>
+                <button class="btn btn-outline">Sign In</button>
+            </nav>
+            
+            <h1 class="gradient-text" style="margin: 40px 0;">Find Your Perfect Match</h1>
+            <p style="font-size: 1.2rem; color: #94a3b8; margin-bottom: 30px;">City-level matching • Fun games • Safe video dates</p>
+            
+            <div style="display: flex; gap: 15px; margin-bottom: 40px;">
+                <button class="btn btn-primary">Start Swiping</button>
+                <button class="btn btn-outline">Watch Demo</button>
+            </div>
+            
+            <div style="display: flex; justify-content: center;">
+                <div style="width: 280px; height: 560px; background: #000; border-radius: 40px; padding: 20px; border: 1px solid rgba(255,255,255,0.1);">
+                    <div style="width: 80px; height: 20px; background: #000; border-radius: 10px; border: 1px solid rgba(255,255,255,0.2); margin: -10px auto 20px;"></div>
+                    <div style="background: #0f172a; border-radius: 20px; padding: 20px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1);">
+                            <h3>Nearby</h3>
+                            <span style="color: #ec4899;">✨</span>
+                        </div>
+                        <div style="display: flex; flex-direction: column; gap: 15px;">
+                            <div style="display: flex; gap: 15px; padding: 15px; background: rgba(255,255,255,0.05); border-radius: 15px;">
+                                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&h=400&fit=crop&crop=face" class="profile-pic">
+                                <div>
+                                    <h4>Sarah, 22</h4>
+                                    <p style="color: #94a3b8; font-size: 0.9rem;">📍 Mumbai</p>
+                                    <div style="display: flex; gap: 8px; margin-top: 10px;">
+                                        <span style="font-size: 0.8rem; background: rgba(236,72,153,0.2); color: #ec4899; padding: 4px 10px; border-radius: 20px;">Music</span>
+                                        <span style="font-size: 0.8rem; background: rgba(236,72,153,0.2); color: #ec4899; padding: 4px 10px; border-radius: 20px;">Travel</span>
+                                        <span style="font-size: 0.8rem; background: rgba(236,72,153,0.2); color: #ec4899; padding: 4px 10px; border-radius: 20px;">Art</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features">
+        <div class="container">
+            <h2 class="gradient-text" style="text-align: center; margin-bottom: 50px;">Why SwipeSpark?</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px;">
+                <div class="card">
+                    <div style="width: 60px; height: 60px; background: linear-gradient(90deg, #ec4899, #f97316); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; font-size: 1.5rem;">📍</div>
+                    <h3 style="text-align: center;">City Level Matching</h3>
+                    <p style="text-align: center; color: #94a3b8;">Find matches in your exact city</p>
+                </div>
+                <div class="card">
+                    <div style="width: 60px; height: 60px; background: linear-gradient(90deg, #ec4899, #f97316); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; font-size: 1.5rem;">❤️</div>
+                    <h3 style="text-align: center;">Mutual Liking</h3>
+                    <p style="text-align: center; color: #94a3b8;">Both must like each other</p>
+                </div>
+                <div class="card">
+                    <div style="width: 60px; height: 60px; background: linear-gradient(90deg, #ec4899, #f97316); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; font-size: 1.5rem;">🎮</div>
+                    <h3 style="text-align: center;">Fun Games</h3>
+                    <p style="text-align: center; color: #94a3b8;">Truth, Dare & 20 Questions</p>
+                </div>
+                <div class="card">
+                    <div style="width: 60px; height: 60px; background: linear-gradient(90deg, #ec4899, #f97316); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; font-size: 1.5rem;">📹</div>
+                    <h3 style="text-align: center;">Video Calls</h3>
+                    <p style="text-align: center; color: #94a3b8;">One-click video dates</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="games">
+        <div class="container">
+            <h2 class="gradient-text" style="text-align: center; margin-bottom: 20px;">Play Together</h2>
+            <p style="text-align: center; color: #94a3b8; margin-bottom: 40px;">Have fun with friends and matches</p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px;">
+                <div class="card">
+                    <div style="width: 60px; height: 60px; background: linear-gradient(90deg, #ec4899, #f97316); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; font-size: 1.5rem;">❓</div>
+                    <h3 style="text-align: center;">Truth or Dare</h3>
+                    <p style="text-align: center; color: #94a3b8;">Answer questions or complete challenges</p>
+                </div>
+                <div class="card">
+                    <div style="width: 60px; height: 60px; background: linear-gradient(90deg, #ec4899, #f97316); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; font-size: 1.5rem;">👑</div>
+                    <h3 style="text-align: center;">20 Questions</h3>
+                    <p style="text-align: center; color: #94a3b8;">Guess who with yes/no questions</p>
+                </div>
+                <div class="card">
+                    <div style="width: 60px; height: 60px; background: linear-gradient(90deg, #ec4899, #f97316); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; font-size: 1.5rem;">💭</div>
+                    <h3 style="text-align: center;">Would You Rather</h3>
+                    <p style="text-align: center; color: #94a3b8;">Fun thought experiments</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="gradient-text">Ready to Start?</h2>
+            <button class="btn btn-primary" style="margin-top: 20px;">Download Now</button>
+        </div>
+    </section>
+
+    <footer style="background: #0f172a; padding: 30px 0; border-top: 1px solid rgba(255,255,255,0.1); text-align: center;">
+        <p style="color: #94a3b8;">&copy; 2024 SwipeSpark. All rights reserved.</p>
+    </footer>
+</body>
+</html>
